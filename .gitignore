@@ -1,0 +1,61 @@
+# Laravel
+/.env
+/.env.*.local
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/package-lock.json
+/composer.lock
+
+# Logs
+*.log
+logs/
+laravel.log
+storage/logs/
+*.log.*
+
+# Operating Systems
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editors
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+.phpactor.json
+/.phpunit.cache
+.phpunit.result.cache
+
+# Build assets
+/public/build
+/public/css
+/public/js
+
+# Environment files (except example)
+.env.backup
+.env.production
+.env.local
+.env.testing
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Package manager files
+/auth.json
+
+# Cache
+bootstrap/cache/
+
+# Testing
+/coverage
