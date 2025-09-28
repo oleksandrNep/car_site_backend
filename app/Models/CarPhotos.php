@@ -22,9 +22,9 @@ class CarPhotos extends Model
         'photo8',
     ];
     
-    // Зв'язок "багато до одного" з авто
+    // багато до одного
     public function car(): BelongsTo
     {
-        return $this->belongsTo(Cars::class, 'car_id'); // Вказуємо foreign key
+        return $this->belongsTo(Cars::class, 'car_id'); 
     }
 }

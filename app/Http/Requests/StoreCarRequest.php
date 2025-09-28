@@ -8,7 +8,7 @@ class StoreCarRequest extends FormRequest
 {
     public function authorize(): bool
     {
-        return true; // Дозволити всім (можна змінити на auth()->check())
+        return true; 
     }
 
     public function rules(): array
